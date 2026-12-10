@@ -21,7 +21,7 @@ A fast, responsive personal portfolio that shows my projects, skills, certificat
 ## Live demo
 | | Link |
 |---|---|
-| 🚀 **Portfolio website** | https://aryashsingh53-ag.github.io |
+| 🚀 **Portfolio website** | aryashsingh53-ag.github.io/aryash-singh-PortFolio/ |
 | 🔗 **LinkedIn** | https://linkedin.com/in/aryash-singh-0a4806410 |
 | 💻 **GitHub** | https://github.com/aryashsingh53-AG |
 
